@@ -60,8 +60,3 @@ ai-invoice-extractor/
    python extractor.py
    ```
 
-## Sample Run & Demo
-- **Loom Walkthrough:** `[Paste your Loom link here]`
-- **Screenshots:** Add images under `assets/` and link them below once captured:
-  - `![Terminal Run](assets/terminal_run.png)`
-  - `![Excel Summary](assets/excel_summary.png)`
