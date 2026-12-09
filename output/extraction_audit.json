@@ -1,0 +1,186 @@
+[
+  {
+    "file": "INV-2026-104_CloudStack_India.pdf",
+    "status": "ok",
+    "anomaly_flags": [],
+    "data": {
+      "document_type": "Invoice",
+      "vendor_name": "CloudStack Solutions Pvt. Ltd.",
+      "vendor_tax_id": "27AABCC4321K1Z5",
+      "invoice_number": "INV-2026-104",
+      "issue_date": "2026-11-18",
+      "currency": "INR",
+      "subtotal": 17500.0,
+      "tax_amount": 3150.0,
+      "total_amount": 20650.0,
+      "payment_status": "Paid",
+      "line_items": [
+        {
+          "description": "Managed Cloud Database Hosting (Nov 2026)",
+          "quantity": 1.0,
+          "unit_price": 12000.0,
+          "line_total": 12000.0
+        },
+        {
+          "description": "Automated Backup & Storage Add-on (500 GB)",
+          "quantity": 2.0,
+          "unit_price": 1500.0,
+          "line_total": 3000.0
+        },
+        {
+          "description": "Dedicated API Gateway Bandwidth",
+          "quantity": 1.0,
+          "unit_price": 2500.0,
+          "line_total": 2500.0
+        }
+      ]
+    }
+  },
+  {
+    "file": "INV-2026-209_Metro_Office_Supplies.pdf",
+    "status": "ok",
+    "anomaly_flags": [
+      "TOTAL_MISMATCH(calc=24780.0",
+      "doc=25450.0)"
+    ],
+    "data": {
+      "document_type": "Invoice",
+      "vendor_name": "Metro Office & Hardware Supplies",
+      "vendor_tax_id": "27AAECM8890P1Z2",
+      "invoice_number": "INV-2026-209",
+      "issue_date": "2026-11-24",
+      "currency": "INR",
+      "subtotal": 21000.0,
+      "tax_amount": 3780.0,
+      "total_amount": 25450.0,
+      "payment_status": "Unpaid",
+      "line_items": [
+        {
+          "description": "Ergonomic Mesh Office Chair",
+          "quantity": 2.0,
+          "unit_price": 6500.0,
+          "line_total": 13000.0
+        },
+        {
+          "description": "USB-C Docking Station",
+          "quantity": 3.0,
+          "unit_price": 2000.0,
+          "line_total": 6000.0
+        },
+        {
+          "description": "A4 Copier Paper Box (5 Reams)",
+          "quantity": 2.0,
+          "unit_price": 1000.0,
+          "line_total": 2000.0
+        }
+      ]
+    }
+  },
+  {
+    "file": "INV-2026-315_BrightWave_Design.pdf",
+    "status": "ok",
+    "anomaly_flags": [],
+    "data": {
+      "document_type": "Invoice",
+      "vendor_name": "BrightWave Digital Studio LLC",
+      "vendor_tax_id": "US-47-9920144",
+      "invoice_number": "INV-2026-315",
+      "issue_date": "2026-12-07",
+      "currency": "USD",
+      "subtotal": 750.0,
+      "tax_amount": 0.0,
+      "total_amount": 750.0,
+      "payment_status": "Paid",
+      "line_items": [
+        {
+          "description": "Landing Page UI/UX Audit & Wireframes",
+          "quantity": 1.0,
+          "unit_price": 450.0,
+          "line_total": 450.0
+        },
+        {
+          "description": "Conversion Copywriting & Asset Pack",
+          "quantity": 1.0,
+          "unit_price": 300.0,
+          "line_total": 300.0
+        }
+      ]
+    }
+  },
+  {
+    "file": "receipt_nova_electronics_usd.jpg",
+    "status": "ok",
+    "anomaly_flags": [],
+    "data": {
+      "document_type": "Receipt",
+      "vendor_name": "NOVA TECH & ELECTRONICS",
+      "vendor_tax_id": "94-3829104",
+      "invoice_number": "NTE-88412",
+      "issue_date": "2026-12-05",
+      "currency": "USD",
+      "subtotal": 260.0,
+      "tax_amount": 22.1,
+      "total_amount": 282.1,
+      "payment_status": "Paid",
+      "line_items": [
+        {
+          "description": "Logitech MX Master 3S Mouse",
+          "quantity": 1.0,
+          "unit_price": 99.0,
+          "line_total": 99.0
+        },
+        {
+          "description": "Keychron Mechanical Keyboard",
+          "quantity": 1.0,
+          "unit_price": 110.0,
+          "line_total": 110.0
+        },
+        {
+          "description": "Braided Thunderbolt 4 Cable",
+          "quantity": 2.0,
+          "unit_price": 25.5,
+          "line_total": 51.0
+        }
+      ]
+    }
+  },
+  {
+    "file": "receipt_urban_brew_cafe.png",
+    "status": "ok",
+    "anomaly_flags": [
+      "MISSING_INVOICE_NO"
+    ],
+    "data": {
+      "document_type": "Receipt",
+      "vendor_name": "URBAN BREW ROASTERS",
+      "vendor_tax_id": "27AABCU9912R1Z8",
+      "invoice_number": null,
+      "issue_date": "2026-12-02",
+      "currency": "INR",
+      "subtotal": 900.0,
+      "tax_amount": 45.0,
+      "total_amount": 945.0,
+      "payment_status": "Paid",
+      "line_items": [
+        {
+          "description": "Cappuccino Regular",
+          "quantity": 2.0,
+          "unit_price": 220.0,
+          "line_total": 440.0
+        },
+        {
+          "description": "Paneer Tikka Sandwich",
+          "quantity": 1.0,
+          "unit_price": 280.0,
+          "line_total": 280.0
+        },
+        {
+          "description": "Dark Chocolate Brownie",
+          "quantity": 1.0,
+          "unit_price": 180.0,
+          "line_total": 180.0
+        }
+      ]
+    }
+  }
+]
